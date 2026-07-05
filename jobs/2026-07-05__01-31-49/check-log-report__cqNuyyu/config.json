@@ -1,0 +1,12 @@
+{
+    "task": {
+        "path": "/var/folders/l1/cj5wxvsx63b8jmzlmq5byvp80000gn/T/harbor-check-cmsfgpmx/check-log-report"
+    },
+    "trial_name": "check-log-report__cqNuyyu",
+    "trials_dir": "jobs/2026-07-05__01-31-49",
+    "agent": {
+        "name": "claude-code",
+        "model_name": "claude-sonnet-4-6"
+    },
+    "job_id": "77e16ee1-59b3-42f1-8b99-5f9496140444"
+}

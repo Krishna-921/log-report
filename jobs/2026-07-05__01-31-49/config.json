@@ -1,0 +1,13 @@
+{
+    "agents": [
+        {
+            "name": "claude-code",
+            "model_name": "claude-sonnet-4-6"
+        }
+    ],
+    "tasks": [
+        {
+            "path": "/var/folders/l1/cj5wxvsx63b8jmzlmq5byvp80000gn/T/harbor-check-cmsfgpmx/check-log-report"
+        }
+    ]
+}

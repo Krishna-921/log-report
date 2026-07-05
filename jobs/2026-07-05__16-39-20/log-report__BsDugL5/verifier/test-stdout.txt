@@ -1,0 +1,24 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.14, pytest-8.4.1, pluggy-1.6.0
+rootdir: /tests
+plugins: json-ctrf-0.3.5
+collected 3 items
+
+../tests/test_outputs.py ..F                                             [100%]
+
+=================================== FAILURES ===================================
+_________________________________ test_values __________________________________
+
+    def test_values():
+        """Verify the computed values."""
+        data = load_report()
+>       assert data["total_requests"] == 6
+E       assert 5 == 6
+
+/tests/test_outputs.py:35: AssertionError
+==================================== PASSES ====================================
+=========================== short test summary info ============================
+PASSED ../tests/test_outputs.py::test_report_exists
+PASSED ../tests/test_outputs.py::test_schema
+FAILED ../tests/test_outputs.py::test_values - assert 5 == 6
+========================= 1 failed, 2 passed in 0.12s ==========================
